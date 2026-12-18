@@ -1,0 +1,38 @@
+{
+  "name": "loopkit-agent-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI that audits React and Next.js codebases for 10 critical AI-agent trust and safety UI patterns.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/yuriiss/loopkit-agent-audit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuriiss/loopkit-agent-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yuriiss/loopkit-agent-audit/issues"
+  },
+  "keywords": [
+    "ai-agents",
+    "react",
+    "nextjs",
+    "audit",
+    "human-in-the-loop",
+    "agent-ui",
+    "trust",
+    "loopkit"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "loopkit-agent-audit": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/scanner.mjs",
+    "./rules": "./src/rules.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
